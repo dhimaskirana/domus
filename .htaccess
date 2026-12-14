@@ -1,0 +1,15 @@
+<IfModule mod_rewrite.c>
+    Options -Indexes
+    RewriteEngine On
+
+    # 1. Blokir akses langsung ke file sensitif (.env, .git, dll)
+    RewriteRule ^(\.env|\.git|\.htaccess|composer\.(json|lock)|spark|env) - [F,L]
+
+    # 2. Blokir akses langsung ke folder internal sistem
+    RewriteRule ^(app|system|writable) - [F,L]
+
+    # 3. Kirim semua request yang bukan file/folder nyata ke index.php
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^(.*)$ index.php/$1 [L]
+</IfModule>

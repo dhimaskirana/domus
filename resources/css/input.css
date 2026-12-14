@@ -1,0 +1,24 @@
+@import "tailwindcss";
+@source "../../app/Views/**/*.php";
+@source "../../app/Controllers/**/*.php";
+
+@theme {
+  /* Warna Utama Aplikasi */
+  --color-primary: #1a365d;
+  --color-primary-hover: #142a4a;
+  --color-primary-soft: #ebf3fa;
+  
+  /* Aksen Sekunder */
+  --color-accent: #b7791f;
+  --color-accent-soft: #fefcbf;
+
+  /* Background & Permukaan */
+  --color-surface: #f4f6f9;
+  --color-card: #ffffff;
+  --color-line: #e2e8f0;
+
+  /* Status Semantik */
+  --color-success: #15803d;
+  --color-warning: #b45309;
+  --color-danger: #b91c1c;
+}

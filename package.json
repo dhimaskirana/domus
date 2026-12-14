@@ -1,0 +1,19 @@
+{
+  "name": "domus",
+  "version": "1.0.0",
+  "description": "**DOMUS** adalah aplikasi manajemen data umat paroki berbasis web yang dibangun menggunakan **CodeIgniter 4** dan **Bootstrap 5**. Aplikasi ini dirancang untuk memudahkan tata kelola administrasi gereja katolik, pencatatan sakramen, manajemen Kartu Keluarga Katolik (KKK), hingga penanganan mutasi/klaim umat antar lingkungan secara efisien dan aman.",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "dev": "npx @tailwindcss/cli -i ./resources/css/input.css -o ./assets/css/style.css --watch",
+    "build": "npx @tailwindcss/cli -i ./resources/css/input.css -o ./assets/css/style.css --minify"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
